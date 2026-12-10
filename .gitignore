@@ -1,0 +1,32 @@
+
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+bin/
+
+# Eclipse configuration
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+db.properties
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
